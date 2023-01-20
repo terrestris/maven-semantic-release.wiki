@@ -32,7 +32,7 @@ Configure semantic-release
         "mavenTarget": "deploy",
         "clean": false,
         "updateSnapshotVersion": true,
-        "settingsPath": "/home/runner/.m2/settings.xml",
+        "settingsPath": "/home/runner/.m2/settings.xml", // the whelk-io/maven-settings-xml-action@v2 action creates the file here
         "processAllModules": true // only needed for multi-module projects
       }
     ],
