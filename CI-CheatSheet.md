@@ -109,7 +109,7 @@ jobs:
       id: semantic
       uses: cycjimmy/semantic-release-action@v3
       with:
-        semantic_version: 19
+        semantic_version: 19 # Fixed versions are recommended so releases don't break the pipeline
         extra_plugins: |
           @semantic-release/changelog@6
           @terrestris/maven-semantic-release@2
