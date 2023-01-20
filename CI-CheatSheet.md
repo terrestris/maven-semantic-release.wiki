@@ -91,12 +91,14 @@ jobs:
       with:
         servers: |
           [
-            # add server configs for publishing here
+            # add server configs for publishing here, include all necessary passwords via secrets
           ]
 
+    # This step is useful so the logs of the semantic-release step are not cluttered with download information
     - name: Install dependencies
       run: mvn compile --batch-mode
 
+    # This is useful for testing semantic-release as the dependencies are cached before the semantic-release step fails
     - name: Save cache
       uses: actions/cache/save@v3
       with:
